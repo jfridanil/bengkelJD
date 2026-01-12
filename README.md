@@ -1,59 +1,69 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Bengkel JD – Sistem Informasi Bengkel Kendaraan
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Bengkel JD adalah aplikasi berbasis web yang digunakan untuk membantu pengelolaan operasional bengkel kendaraan, mulai dari pencatatan layanan servis, transaksi, hingga laporan.  
+Aplikasi ini dikembangkan untuk meningkatkan efisiensi, akurasi data, dan kemudahan monitoring aktivitas bengkel.
 
-## About Laravel
+---
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## 🚀 Fitur Utama
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+- 🔐 **Autentikasi Pengguna**
+  - Login sistem untuk mengakses aplikasi
+- 🧾 **Manajemen Transaksi**
+  - Pencatatan transaksi servis dan order
+  - Riwayat transaksi tersimpan rapi
+- 🛠️ **Manajemen Layanan Bengkel**
+  - Pencatatan layanan servis kendaraan
+- 📊 **Invoice**
+  - Rekap data transaksi
+  - Ekspor laporan (PDF)
+- 👥 **Multi Role User**
+  - Admin
+  - Kasir
+  - Owner
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+---
 
-## Learning Laravel
+## 🧩 Teknologi yang Digunakan
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+- **Framework** : Laravel
+- **Bahasa Pemrograman** : PHP
+- **Database** : MySQL
+- **Frontend** : Blade Template
+- **Version Control** : Git & GitHub
+- **Web Server** : Apache (XAMPP)
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+---
 
-## Laravel Sponsors
+## 🖥️ Screenshot Aplikasi
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+> 📸 *Screenshot akan ditambahkan*
 
-### Premium Partners
+Landing Page
+<img width="1847" height="973" alt="image" src="https://github.com/user-attachments/assets/d1f8e9a8-c257-4812-b52e-3aaf1ff6232a" />
+Halaman Login
+<img width="1734" height="961" alt="image" src="https://github.com/user-attachments/assets/50e53aef-5063-4119-8f1f-2494e4a04e54" />
+ 
+Dashboard Admin
+<img width="1845" height="984" alt="image" src="https://github.com/user-attachments/assets/d7f6ffac-6f3c-4692-86bc-c7d40e627865" />
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+Halaman Transaksi
+<img width="1838" height="978" alt="image" src="https://github.com/user-attachments/assets/1fb7febf-3a2c-4a47-ad90-623c4d302a5c" />
 
-## Contributing
+Invoice
+<img width="1585" height="961" alt="image" src="https://github.com/user-attachments/assets/453a3f14-81c3-4e60-a984-23a7b0a17b94" />
+  
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+---
 
-## Code of Conduct
+## ⚙️ Instalasi & Konfigurasi
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+1. Clone repository:
+   ```bash
+   git clone https://github.com/jfridanil/bengkelJD.git
 
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+   cd (nama project)
+   composer install
+   php artisan key:generate
+   php artisan migrate
+   php artisan serve
